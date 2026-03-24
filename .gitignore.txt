@@ -1,0 +1,21 @@
+# Ignore documentation files
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.pdf
+*.xls
+*.xlsx
+
+# Optional: ignore other common report formats
+*.odt
+*.odp
+*.ods
+
+# Ignore temporary files
+~$*
+*.tmp
+
+# Ignore system files
+.DS_Store
+Thumbs.db
